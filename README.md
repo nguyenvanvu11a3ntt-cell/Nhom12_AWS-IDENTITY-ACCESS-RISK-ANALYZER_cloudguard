@@ -146,3 +146,6 @@ Các kiểm thử cục bộ dùng HTTP giả lập. Chưa thực hiện đăng 
 ## Kết quả giai đoạn 15
 
 Ngày 16/12/2026, `flutter analyze` không báo lỗi, `flutter test` đạt 55/55 test và `flutter build apk --debug` thành công. APK cuối có dung lượng 198.149.677 byte. Test bao gồm role gating telemetry, parse metadata Inventory từ response envelope và phân biệt lịch sử rỗng với lỗi API. Xem [báo cáo nghiệm thu](docs/ACCEPTANCE_REPORT.md) để biết phạm vi, kết quả người dùng cung cấp và các bước cần kiểm thử lại trên Android.
+
+## Video Demo
+https://youtube.com/watch?v=9sjTARUESzg&si=x0OWWYYKpvBKtT6K
